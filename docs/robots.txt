@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://andeonstudios.github.io/sitemap.xml

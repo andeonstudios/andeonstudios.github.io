@@ -1,0 +1,119 @@
+@font-face{font-family:Montserrat;src:url(fuentes/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Mulish;src:url(fuentes/mulish.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+
+:root{color-scheme:light;--noche:#061a33;--azul:#0f4a7d;--hielo:#5bb8ea;--nieve:#f4f9fd;--tinta:#0b2039;--margen:max(5vw,18px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--nieve);color:var(--tinta);font:17px/1.6 Mulish,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:Montserrat,"Segoe UI",system-ui,sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.015em}
+h1{font-size:clamp(2.3rem,4.6vw,3.9rem)}
+h2{font-size:clamp(1.9rem,3.4vw,2.9rem)}
+h3{font-size:1.25rem;line-height:1.2}
+p{margin:0;text-wrap:pretty}
+a{color:#0b5f9e;text-underline-offset:.18em}
+:focus-visible{outline:3px solid var(--hielo);outline-offset:3px;border-radius:4px}
+.franja{padding:clamp(48px,7vw,104px) var(--margen)}
+.caja{max-width:1240px;margin-inline:auto}
+.saltar{position:absolute;left:-999px;top:0;background:#fff;padding:12px 18px;z-index:9}
+.saltar:focus{left:8px;top:8px}
+
+.boton{display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;border-radius:999px;background:var(--b,#fff);color:var(--bt,var(--noche));font:700 1rem/1.2 Montserrat,"Segoe UI",sans-serif;text-decoration:none;transition:transform .15s}
+.boton:hover{transform:translateY(-2px)}
+.acciones{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:28px}
+.acciones a:not(.boton){color:inherit;font-weight:700;padding-block:12px}
+.estado{font-weight:700}
+
+/* Cabecera */
+.cabecera{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 28px;padding:14px var(--margen);background:var(--noche);color:#fff}
+.marca{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none;font:800 1.1rem/1 Montserrat,"Segoe UI",sans-serif}
+.marca img{width:50px}
+.cabecera nav{display:flex;flex-wrap:wrap;gap:0 24px}
+.cabecera nav a{color:inherit;text-decoration:none;font-weight:600;padding:10px 0}
+.cabecera nav a:hover,.cabecera nav [aria-current]{text-decoration:underline;text-decoration-thickness:2px}
+
+/* Portada */
+.portada{position:relative;overflow:hidden;color:#fff;background:linear-gradient(#061a33,#0d467a 46%,#4ba6d8 82%,#a5dbf5);min-height:clamp(600px,50vw,860px)}
+.portada .cabecera{position:relative;z-index:2;background:none}
+.portada .lema{position:relative;z-index:1;max-width:min(41vw,640px);margin-left:var(--margen);padding-top:clamp(28px,5vw,90px);pointer-events:none}
+.portada .lema>*{pointer-events:auto}
+.portada .lema p{margin-top:20px;font-size:1.15rem;max-width:30em}
+.andes{position:absolute;left:0;bottom:0;width:140%;height:100%}
+.mundo{transition:transform .25s;transform-box:fill-box;transform-origin:center}
+.mundo:hover{transform:scale(1.1)}
+.mundo:focus-visible circle{stroke:#ffd76a;stroke-width:10}
+@media(max-width:900px){
+  .portada{min-height:0}
+  .portada .lema{max-width:none;margin-right:var(--margen);padding-top:28px}
+  .andes{position:static;display:block;width:100%;height:clamp(400px,66vw,560px)}
+}
+
+/* Franja de cada juego */
+.juego{position:relative;background:var(--f);color:var(--t);overflow:hidden}
+.juego .texto p{font-size:1.15rem;margin-top:16px;max-width:34em}
+.juego .texto .estado{font-size:1rem}
+.juego.fondo{min-height:min(56vw,860px);display:grid;align-items:center}
+.juego.fondo>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:75% 60%}
+.juego.fondo .texto{position:relative;margin-left:23vw;max-width:min(35vw,520px);padding-block:48px 90px}
+.juego.fondo h1,.juego.fondo h2{font-size:clamp(2.6rem,6vw,5.2rem)}
+.juego.cartel>img{width:100%}
+.juego.cartel .texto{display:grid;grid-template-columns:minmax(0,1.3fr) auto;gap:12px 48px;align-items:center;padding:20px var(--margen) clamp(48px,6vw,84px);max-width:calc(1240px + 2*var(--margen));margin-inline:auto}
+.juego.cartel .texto p{margin-top:12px}
+.juego.cartel .acciones{margin-top:0}
+.pixel{image-rendering:pixelated}
+@media(max-width:900px){
+  .juego.fondo{display:flex;flex-direction:column;align-items:stretch;min-height:0}
+  .juego.fondo>img{position:static;order:2;height:auto;aspect-ratio:1/.82;object-position:86% 70%;margin-top:-40px;-webkit-mask:linear-gradient(#0000,#000 22%);mask:linear-gradient(#0000,#000 22%)}
+  .juego.fondo .texto{margin:0;max-width:none;padding:48px var(--margen) 0;z-index:1}
+  .juego.cartel .texto{grid-template-columns:minmax(0,1fr);gap:24px}
+}
+
+/* Cómo hacemos los juegos */
+.principios{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px clamp(32px,6vw,96px);align-items:start}
+.principios .intro p{margin-top:20px}
+.principios dl{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 40px}
+dt{font:800 1.25rem/1.2 Montserrat,"Segoe UI",sans-serif;color:var(--azul)}
+.principios dd{margin:8px 0 0}
+.contacto{background:var(--azul);color:#fff}
+.contacto .caja{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px 48px}
+.contacto p{margin-top:12px;font-size:1.1rem;max-width:36em}
+@media(max-width:900px){.principios{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.principios dl{grid-template-columns:minmax(0,1fr);gap:24px}}
+
+/* Página de juego */
+.descripcion{font-size:clamp(1.2rem,2vw,1.55rem);line-height:1.5;max-width:42em}
+.rasgos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:36px 48px;margin-top:clamp(36px,5vw,64px)}
+.rasgos h3{color:var(--azul);font-size:1.4rem}
+.rasgos ul{margin:14px 0 0;padding-left:1.1em}
+.rasgos li+li{margin-top:10px}
+.galeria{background:var(--noche);color:#fff;padding-inline:0}
+.galeria h2{padding-inline:var(--margen)}
+.tira{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:var(--margen);padding:28px var(--margen) 16px;scrollbar-color:var(--hielo) transparent}
+.tira figure{flex:0 0 min(84vw,680px);margin:0;scroll-snap-align:start}
+.tira img{width:100%;aspect-ratio:16/9;border-radius:10px}
+.tira figcaption{margin-top:10px;font-size:1rem}
+.ficha{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px 48px;margin:28px 0 0}
+.ficha dd{margin:4px 0 0}
+.ficha dt{font-size:1.05rem}
+
+/* Textos legales y soporte */
+.titular{background:var(--azul);color:#fff}
+.titular .franja{padding-block:clamp(36px,5vw,72px)}
+.titular p{margin-top:12px;font-size:1.1rem}
+.titular a{color:inherit}
+.legal{max-width:44em;overflow-wrap:break-word}
+.legal h2{font-size:1.55rem;margin:2em 0 .6em}
+.legal h2:first-child{margin-top:0}
+.legal p+p{margin-top:1em}
+.legal ul{padding-left:1.2em;margin:1em 0}
+.legal li+li{margin-top:.6em}
+
+.pie{background:var(--noche);color:#dcecf8;padding:48px var(--margen)}
+.pie .caja{display:flex;flex-wrap:wrap;gap:28px 64px;justify-content:space-between}
+.pie a{color:inherit}
+.pie ul{list-style:none;margin:0;padding:0}
+.pie li a{display:inline-block;padding:7px 0}
+.pie p{margin-top:14px}
+.pie .listas{display:flex;flex-wrap:wrap;gap:12px 56px}
+
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

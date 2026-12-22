@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "sitio", "runtimeExecutable": "node", "runtimeArgs": ["generar.mjs", "--ver"], "port": 4173 }
+  ]
+}
