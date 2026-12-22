@@ -15,18 +15,18 @@
       { "titulo": "Combates que se entienden", "puntos": ["Ocho especies gratuitas, cada una con una habilidad pasiva y otra activa.", "La formación importa: quién va delante y quién espera detrás.", "Amistosos desde duelos hasta 6 contra 6."] },
       { "titulo": "De coliseo en coliseo", "puntos": ["Cada coliseo tiene su dios, su regla y su jefe.", "Gana estrellas de Bronce, Plata y Oro para abrir el siguiente.", "Duelo en red local: dos dispositivos en la misma wifi."] }
     ],
-    "ficha": { "Género": "Estrategia y gestión", "Plataforma": "Android", "Idiomas": "Español", "Edad": "13 años en adelante", "Precio": "Los tres primeros coliseos, gratis. El resto, con una sola compra. Personajes y aspectos opcionales", "Conexión": "Se juega sin conexión" },
+    "ficha": { "Género": "Estrategia y gestión", "Plataforma": "Android", "Idiomas": "Español e inglés", "Edad": "13 años en adelante", "Precio": "Los tres primeros coliseos, gratis. El resto, con una sola compra. Personajes y aspectos opcionales", "Conexión": "Se juega sin conexión" },
     "capturas": ["Combate de seis contra seis", "Lluvia de fuego de un jefe", "Mapa de los siete coliseos", "Combate de tríos", "Entrenamiento en el gimnasio", "Banquete del viernes", "El patio de la academia", "Preparación de la formación"]
   },
   "en": {
     "lema": "Run an academy of fantastic fighters and conquer seven colosseums.",
-    "descripcion": "You have inherited a forgotten academy. You have a protective bear, an impatient rabbit and an apprentice of magic. The cup is on Saturday. You don't throw the punches here: you prepare those who do. Train, rest, recruit and choose the formation. Then give the right order at the right moment.",
+    "descripcion": "You have inherited a forgotten academy. You have a protective bear, an impatient rabbit and a young apprentice of magic. The cup is on Saturday. You don't throw the punches here: you prepare those who do. Train, rest, recruit and choose the formation. Then give the right order at the right moment.",
     "secciones": [
-      { "titulo": "Run your academy", "puntos": ["Train power, vitality, defense and speed, and keep an eye on fatigue.", "Recruit hopefuls at the tavern. Every fighter has a character of their own.", "Fridays are for fun: a banquet, dancing, singing, arm wrestling or the market."] },
-      { "titulo": "Fights you can follow", "puntos": ["Eight free species, each with a passive and an active ability.", "Formation matters: who goes in front and who waits behind.", "Friendly matches from duels to 6 against 6."] },
+      { "titulo": "Run your academy", "puntos": ["Train power, vitality, defence and speed, and keep an eye on fatigue.", "Hire recruits at the tavern. Each fighter has their own character.", "Fridays are for fun: banquet, dance, song, arm wrestling or market."] },
+      { "titulo": "Battles you can read", "puntos": ["Eight free species, each with a passive and an active ability.", "Formation matters: who goes in front and who waits behind.", "Friendlies from duels up to 6 against 6."] },
       { "titulo": "From colosseum to colosseum", "puntos": ["Every colosseum has its god, its rule and its boss.", "Earn Bronze, Silver and Gold stars to open the next one.", "Local network duel: two devices on the same wifi."] }
     ],
-    "ficha": { "Genre": "Strategy and management", "Platform": "Android", "Languages": "Spanish", "Age": "13 and over", "Price": "First three colosseums free. The rest is a one-time purchase. Optional characters and skins", "Connection": "Plays offline" },
-    "capturas": ["A six against six fight", "A boss raining fire", "Map of the seven colosseums", "A trios fight", "Training at the gym", "Friday banquet", "The academy yard", "Setting up the formation"]
+    "ficha": { "Genre": "Strategy and management", "Platform": "Android", "Languages": "English and Spanish", "Age": "13 and over", "Price": "First three colosseums free. The rest is a one-time purchase. Optional characters and skins", "Connection": "Plays offline" },
+    "capturas": ["A six against six fight", "A boss fight in the Colosseum of Vulcan", "Map of the seven colosseums", "A trios fight", "Training at the gym", "Friday banquet", "The academy yard", "Setting up the formation"]
   }
 }

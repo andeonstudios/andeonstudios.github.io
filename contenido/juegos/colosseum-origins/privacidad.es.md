@@ -9,7 +9,7 @@ Colosseum Origins no nos envía datos tuyos, no lleva anuncios, no usa analític
 ## Qué se guarda en tu dispositivo
 
 - **La partida:** el nombre de tu academia, tus luchadores, tu progreso y las últimas repeticiones.
-- **Los ajustes:** volumen, vibración y efectos.
+- **Los ajustes:** idioma, volumen, vibración y efectos.
 - **Tus compras:** qué productos tienes, para poder jugar sin conexión. No se guardan datos de pago.
 - **Registros de combate:** modelo del dispositivo, sistema, tamaño de pantalla, rendimiento, y resultado y duración de cada combate. Sirven para encontrar fallos.
 
